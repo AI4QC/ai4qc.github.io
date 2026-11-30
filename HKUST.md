@@ -1,5 +1,7 @@
 <sup>#</sup> Co-first author; <sup>\*</sup> Corresponding author
 
+🤖[34] Zhang, Z., Hao, K., Liu, X., **Cheng, L.**<sup>\*</sup> ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models. arXiv:2611.37553. (2026). [Link](https://arxiv.org/abs/2611.37553) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2611.37553"></span>
+
 🔍[33] Song, Z., Pang, Z., **Cheng, L.**<sup>\*</sup> Probing the Limits of Materials Design via a Comprehensive Crystal Database of 14.6 Million Structures with 140 Properties. arXiv:2610.32678. (2026). [Link](https://arxiv.org/abs/2610.32678) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2610.32678"></span>
 
 🔮[32] Jacobson, G.; Shao, C.; Bakalov, T. I.; **Cheng, L.**; McCoy, A. B.<sup>\*</sup>, Machine-Learned Potentials for Accelerated CCSD(T)-level Evaluations: Applications to OH(H2O)n. *ChemRxiv*, **2026**. [Link](https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15008636/v1) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-doi="10.26434/chemrxiv.15008636/v1"></span>
