@@ -8,7 +8,14 @@
 <h2>
     Pre-HKUST Publication
 </h2>
-<div class="h5" style="line-height: 1.5;">
+<div class="pub-filter">
+    <label for="pub-year-filter">Filter by year:</label>
+    <select id="pub-year-filter" class="pub-year-select">
+        <option value="all">All years</option>
+    </select>
+    <span id="pub-count" class="pub-count"></span>
+</div>
+<div class="h5 pub-list" style="line-height: 1.5;">
 {{ PreHKUST | markdown }}
 </div>
 {% endblock %}

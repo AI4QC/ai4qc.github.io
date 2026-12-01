@@ -650,3 +650,26 @@ body .carousel-control-prev {
   pointer-events: none;
   filter: drop-shadow(0 2px 4px rgba(15, 23, 42, 0.18));
 }
+
+/* Publication year filter */
+.pub-filter {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.5rem 0 1.2rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+.pub-year-select {
+  padding: 0.2rem 0.5rem;
+  min-width: 110px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background-color: #fff;
+  font-size: 0.9rem;
+}
+.pub-count {
+  color: #6b7280;
+  font-size: 0.85rem;
+}
