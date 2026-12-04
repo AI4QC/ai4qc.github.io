@@ -22,6 +22,7 @@ run:
 freeze:
 	python main.py sitedata/ --build
 	cp -rf .well-known build
+	cp -rf PARC build/
 
 # check code format
 format-check:
