@@ -22,7 +22,7 @@
 
 🧪[26] Xiao, Z., Ding, X., Lou, Y., **Cheng, L.**<sup>\*</sup>, Li, C.<sup>\*</sup> A Survey of Neural Network Variational Monte Carlo from a Computing Workload Characterization Perspective. arXiv:2603.18126. (2026). [Link](https://arxiv.org/abs/2603.18126) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2603.18126"></span>
 
-🤖[25] Li, W.<sup>\*</sup>, Ren, J., **Cheng, L.**, Gong, C. Autonomous Quantum Simulation through Large Language Model Agents. arXiv:2601.10194. (2026). [Link](https://arxiv.org/abs/2601.10194) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2601.10194"></span>
+🤖[25] Li, W.<sup>\*</sup>, Ren, J., **Cheng, L.**, Gong, C. Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics. Accepted by JCTC (2026). [Link](https://arxiv.org/abs/2601.10194) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2601.10194"></span>
 
 🔮[24] Wang, C.<sup>#</sup>, Huang, L.<sup>#</sup>, Wei, X.<sup>#</sup>, Qin, T., Jiang, A., **Cheng, L.**<sup>\*</sup>, Zhang, J.<sup>\*</sup> Scalable Machine Learning Force Fields for Macromolecular Systems Through Long-Range Aware Message Passing. arXiv:2601.03774. (2026). [Link](https://arxiv.org/abs/2601.03774) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2601.03774"></span>
 
