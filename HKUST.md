@@ -1,6 +1,6 @@
 <sup>#</sup> Co-first author; <sup>\*</sup> Corresponding author
 
-🤖[36] Li, W.<sup>\*</sup>, Ren, J., **Cheng, L.**, Gong, C. Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics. Accepted by JCTC (2026). [Link](https://arxiv.org/abs/2601.10194) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2601.10194"></span>
+🤖[36] Li, W.<sup>\*</sup>, Ren, J., **Cheng, L.**, Gong, C. Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics. *J. Chem. Theory Comput.*, **2026**. [Link](https://doi.org/10.1021/acs.jctc.6c02206) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-doi="10.1021/acs.jctc.6c02206"></span>
 
 🔮[35] Wu, X., Liu, X., Head-Gordon, M., **Cheng, L.**<sup>\*</sup>, Song, Z.<sup>\*</sup> Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy. arXiv:2612.05372. (2026). [Link](https://arxiv.org/abs/2612.05372) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2612.05372"></span>
 
