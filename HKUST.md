@@ -1,5 +1,7 @@
 <sup>#</sup> Co-first author; <sup>\*</sup> Corresponding author
 
+🤖[37] Li, W., Ren, J., **Cheng, L.**<sup>\*</sup>, Gong, C. Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics. *J. Chem. Theory Comput.*, **2026**. [Link](https://doi.org/10.1021/acs.jctc.6c02206) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-doi="10.1021/acs.jctc.6c02206"></span>
+
 🔮[36] Wu, X., Liu, X., Head-Gordon, M., **Cheng, L.**<sup>\*</sup>, Song, Z.<sup>\*</sup> Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy. arXiv:2612.05372. (2026). [Link](https://arxiv.org/abs/2612.05372) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2612.05372"></span>
 
 🧪[35] Yin, H., Zhang, L., Wu, G.<sup>\*</sup>, **Cheng, L.**<sup>\*</sup> Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models. arXiv:2611.40689. (2026). [Link](https://arxiv.org/abs/2611.40689) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2611.40689"></span>
