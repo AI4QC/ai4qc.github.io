@@ -1,6 +1,6 @@
 <sup>#</sup> Co-first author; <sup>\*</sup> Corresponding author
 
-🔍[37] Ting, H., Song, Z., **Cheng, L.**<sup>\*</sup> Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction. arXiv:2612.11173. (2026). [Link](https://arxiv.org/abs/2612.11173) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2612.11173"></span>
+🔍[37] Ting, H., Song, Z.<sup>\*</sup>, **Cheng, L.**<sup>\*</sup> Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction. arXiv:2612.11173. (2026). [Link](https://arxiv.org/abs/2612.11173) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-arxiv-id="2612.11173"></span>
 
 🤖[36] Li, W.<sup>\*</sup>, Ren, J., **Cheng, L.**, Gong, C. Multi-Agent Large Language Model Architecture for Tensor Network Simulation of Quantum Dynamics. *J. Chem. Theory Comput.*, **2026**. [Link](https://doi.org/10.1021/acs.jctc.6c02206) <span class="altmetric-embed" data-badge-type="donut" data-badge-width="20" data-doi="10.1021/acs.jctc.6c02206"></span>
 
