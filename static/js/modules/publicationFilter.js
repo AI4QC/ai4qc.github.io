@@ -78,6 +78,17 @@
 
     select.addEventListener("change", apply);
     apply();
+
+    document.querySelectorAll(".author-toggle").forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        var full = link.nextElementSibling;
+        if (!full || !full.classList.contains("full-authors")) return;
+        var expanded = full.style.display !== "none";
+        full.style.display = expanded ? "none" : "inline";
+        link.textContent = expanded ? link.dataset.show : link.dataset.hide;
+      });
+    });
   }
 
   if (document.readyState === "loading") {

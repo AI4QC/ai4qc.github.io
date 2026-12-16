@@ -673,3 +673,16 @@ body .carousel-control-prev {
   color: #6b7280;
   font-size: 0.85rem;
 }
+.author-toggle {
+  font-size: 0.82rem;
+  color: #2e8b57;
+  text-decoration: none;
+  white-space: nowrap;
+  margin-left: 0.25rem;
+}
+.author-toggle:hover {
+  text-decoration: underline;
+}
+.full-authors {
+  color: #555;
+}
